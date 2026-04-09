@@ -1,0 +1,64 @@
+# ------------------------------
+# Python
+# ------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# ------------------------------
+# Jupyter Notebook
+# ------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------
+# Streamlit
+# ------------------------------
+.streamlit/
+
+# ------------------------------
+# Data files (optional - keep if large/private)
+# ------------------------------
+# data/*.csv
+# data/*.xlsx
+
+# If you WANT to include dataset, comment above and use:
+# !data/processed_songs.csv
+
+# ------------------------------
+# Models (IMPORTANT)
+# ------------------------------
+# models/*.pkl
+# models/*.joblib
+
+# If you WANT to include model (recommended for demo), comment above and use:
+# !models/music_recommendation_model.pkl
+
+# ------------------------------
+# Logs
+# ------------------------------
+*.log
+
+# ------------------------------
+# OS files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# IDE / Editor
+# ------------------------------
+.vscode/
+.idea/
+
+# ------------------------------
+# Environment variables
+# ------------------------------
+.env
